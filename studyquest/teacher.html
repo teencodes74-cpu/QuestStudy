@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>StudyQuest | Teacher Dashboard</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-page="teacher" data-role="teacher">
+  <header class="topbar">
+    <h1>Teacher Dashboard</h1>
+    <div class="topbar-actions">
+      <span id="welcomeName"></span>
+      <button id="logoutBtn" class="btn btn-ghost">Logout</button>
+    </div>
+  </header>
+
+  <main class="layout two-col">
+    <section class="card">
+      <h2>Assign New Task</h2>
+      <form id="assignTaskForm" class="stack">
+        <label for="studentId">Student ID</label>
+        <input id="studentId" name="studentId" required />
+
+        <label for="taskTitle">Task Title</label>
+        <input id="taskTitle" name="taskTitle" required />
+
+        <label for="taskPoints">Points</label>
+        <input id="taskPoints" name="taskPoints" type="number" min="1" required />
+
+        <button class="btn btn-primary" type="submit">Create Task</button>
+      </form>
+      <p id="teacherMessage" class="message"></p>
+    </section>
+
+    <section class="card">
+      <h2>All Tasks</h2>
+      <div id="allTasks" class="task-list"></div>
+    </section>
+  </main>
+
+  <script src="script.js" defer></script>
+</body>
+</html>

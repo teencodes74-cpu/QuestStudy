@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>StudyQuest | Admin Panel</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-page="admin" data-role="admin">
+  <header class="topbar">
+    <h1>Admin Panel</h1>
+    <div class="topbar-actions">
+      <span id="welcomeName"></span>
+      <button id="logoutBtn" class="btn btn-ghost">Logout</button>
+    </div>
+  </header>
+
+  <main class="layout admin-grid">
+    <section class="card">
+      <h2>Manage Students</h2>
+      <form id="studentForm" class="stack">
+        <input name="id" placeholder="Student ID" required />
+        <input name="name" placeholder="Name" required />
+        <input name="password" type="password" placeholder="Password (for add/update)" />
+        <select name="active">
+          <option value="true">Active</option>
+          <option value="false">Inactive</option>
+        </select>
+        <div class="button-row">
+          <button type="submit" class="btn btn-primary" data-op="upsert">Add / Edit</button>
+          <button type="button" class="btn btn-danger" data-op="delete">Delete</button>
+        </div>
+      </form>
+      <div id="studentUsers" class="user-list"></div>
+    </section>
+
+    <section class="card">
+      <h2>Manage Teachers</h2>
+      <form id="teacherForm" class="stack">
+        <input name="id" placeholder="Teacher ID" required />
+        <input name="name" placeholder="Name" required />
+        <input name="password" type="password" placeholder="Password (for add/update)" />
+        <select name="active">
+          <option value="true">Active</option>
+          <option value="false">Inactive</option>
+        </select>
+        <div class="button-row">
+          <button type="submit" class="btn btn-primary" data-op="upsert">Add / Edit</button>
+          <button type="button" class="btn btn-danger" data-op="delete">Delete</button>
+        </div>
+      </form>
+      <div id="teacherUsers" class="user-list"></div>
+    </section>
+
+    <p id="adminMessage" class="message full"></p>
+  </main>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
