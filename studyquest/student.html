@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>StudyQuest | Student Dashboard</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-page="student" data-role="student">
+  <header class="topbar">
+    <h1>Student Dashboard</h1>
+    <div class="topbar-actions">
+      <span id="welcomeName"></span>
+      <button id="logoutBtn" class="btn btn-ghost">Logout</button>
+    </div>
+  </header>
+
+  <main class="layout two-col">
+    <section class="card">
+      <h2>Total Points</h2>
+      <p id="totalPoints" class="metric">0</p>
+    </section>
+
+    <section class="card full">
+      <h2>Assigned Tasks</h2>
+      <div id="studentTasks" class="task-list"></div>
+    </section>
+  </main>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
